@@ -7,6 +7,4 @@
 
 <h3 align="center">Languages</h3>
 
-<div align="center">
-<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ismaelgansonre](https://github-stats-extended.vercel.app/api/top-langs?username=ismaelgansonre&langs_count=7&theme=synthwave)&layout=compact&theme=dracula&langs_count=8" alt="Top Languages" />
-</div>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=ismaelgansonre&langs_count=7&theme=synthwave)](https://github-stats-extended.vercel.app/api/top-langs?username=ismaelgansonre&langs_count=7&theme=synthwave)
